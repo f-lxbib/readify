@@ -1,0 +1,164 @@
+/* Tablet Styles */
+@media (max-width: 1024px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .book-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 15px;
+    }
+    
+    .search-section,
+    .content-section {
+        padding: 25px;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .book-card {
+        flex-direction: column;
+    }
+    .book-image {
+        width: 100%;
+        height: 250px;
+    }
+    .container {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .search-container {
+        flex-direction: column;
+    }
+    
+    #searchInput {
+        min-width: unset;
+        width: 100%;
+    }
+    
+    #searchBtn {
+        width: 100%;
+        padding: 12px 20px;
+    }
+    
+    .tabs {
+        justify-content: center;
+    }
+    
+    .tab {
+        flex: 1;
+        min-width: 120px;
+        text-align: center;
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+    
+    .book-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .book-card {
+        padding: 15px;
+    }
+    
+    .book-image {
+        height: 250px;
+    }
+    
+    .search-section,
+    .content-section {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .book-actions {
+        justify-content: center;
+    }
+    
+    .btn {
+        flex: 1;
+        min-width: 100px;
+    }
+
+    .genre-filter {
+        width: 100%;
+        min-width: unset;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .container {
+        padding: 8px;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .search-section,
+    .content-section {
+        padding: 15px;
+        border-radius: 15px;
+    }
+    
+    header {
+        padding: 15px;
+        border-radius: 15px;
+    }
+    
+    .tab {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+    
+    .book-card {
+        padding: 12px;
+    }
+    
+    .book-image {
+        height: 160px;
+    }
+    
+    .book-title {
+        font-size: 1.1rem;
+    }
+    
+    .book-author {
+        font-size: 14px;
+    }
+    
+    .btn {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+    
+    .review-form {
+        padding: 15px;
+    }
+    
+    .review-item {
+        padding: 15px;
+    }
+}
+
+/* Landscape Phone */
+@media (max-width: 768px) and (orientation: landscape) {
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .book-image {
+        height: 140px;
+    }
+}
